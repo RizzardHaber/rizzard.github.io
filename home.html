@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Gaming & Technology</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0d0f17;
+      --bg-card: #161926;
+      --neon-cyan: #00f2fe;
+      --neon-purple: #a55eea;
+      --text-main: #ffffff;
+      --text-muted: #a4b0be;
+      --border-color: #262b40;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Kanit', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+    header {
+      width: 100%;
+      min-height: 420px;
+      aspect-ratio: 16 / 5;
+      background: linear-gradient(rgba(13, 15, 23, 0.65), rgba(13, 15, 23, 0.85)),
+                  url('https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      border-bottom: 2px solid var(--neon-cyan);
+    }
+    header h1 {
+      font-size: clamp(32px, 5vw, 54px);
+      font-weight: 700;
+      margin-bottom: 12px;
+      text-shadow: 0 0 20px rgba(0, 242, 254, 0.6);
+    }
+    header p.tagline {
+      font-size: clamp(18px, 2.5vw, 24px);
+      color: #e2e8f0;
+      max-width: 750px;
+    }
+    section { padding: 60px 8%; }
+    .section-header { text-align: center; margin-bottom: 40px; }
+    .section-header h2 { font-size: 30px; color: var(--neon-cyan); margin-bottom: 8px; }
+    .section-header p { color: var(--text-muted); font-size: 16px; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 8px 25px rgba(0, 242, 254, 0.15);
+    }
+    .card h3 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+    .card p { color: var(--text-muted); font-size: 15px; }
+    footer {
+      background: #08090e;
+      padding: 35px 8%;
+      text-align: center;
+      border-top: 1px solid var(--border-color);
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Gaming & Technology</h1>
+    <p class="tagline">"เปิดโลกเกมและเทคโนโลยี อัปเดตทุกเรื่องที่คนรักเกมต้องรู้"</p>
+  </header>
+
+  <section>
+    <div class="section-header">
+      <h2>ยินดีต้อนรับสู่ Gaming & Technology</h2>
+      <p>แหล่งรวมข่าวสารเกม รีวิวเจาะลึก และความรู้ด้านฮาร์ดแวร์คอมพิวเตอร์สำหรับเกมเมอร์ยุคใหม่</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>📰 ข่าวสารเกมและเทคโนโลยีล่าสุด</h3>
+        <p>เกาะติดทุกกระแสในวงการเกม ทั้งวันเปิดตัวเกมฟอร์มยักษ์ อัปเดตแพตช์สำคัญ และนวัตกรรมการ์ดจอซีพียูรุ่นใหม่ล่าสุด</p>
+      </div>
+      <div class="card">
+        <h3>🔥 เกมที่กำลังได้รับความนิยม</h3>
+        <p>คัดสรรเกม PC และเกมออนไลน์ยอดฮิตที่กำลังมาแรง พร้อมบทวิเคราะห์เจาะลึกข้อดี-ข้อเสียก่อนตัดสินใจเล่น</p>
+      </div>
+      <div class="card">
+        <h3>🖥️ แนะนำอุปกรณ์คอมพิวเตอร์เล่นเกม</h3>
+        <p>แนวทางการจัดสเปกคอมพิวเตอร์ให้คุ้มค่าทุกงบประมาณ พร้อมรีวิว Gaming Gear เมาส์ คีย์บอร์ด และจอภาพ</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong style="color: var(--neon-cyan); font-size: 18px;">Gaming & Technology</strong><br>
+    ขอบคุณที่เข้ามาเยี่ยมชมเว็บไซต์ของเรา | © 2026 Gaming & Technology
+  </footer>
+
+</body>
+</html>
